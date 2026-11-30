@@ -1,0 +1,11 @@
+{% comment %}
+  Journal card. Usage:
+  {% include journal-card.html url="/journal/…" title="…" excerpt="…" image="/assets/images/…" %}
+{% endcomment %}
+<article class="journal-card">
+  <a class="journal-card__media" href="{{ include.url | default: '#journal' | relative_url }}" aria-label="{{ include.title }}">
+    {% if include.image %}<img src="{{ include.image | relative_url }}" alt="" loading="lazy">{% endif %}
+  </a>
+  <h3 class="journal-card__title">{{ include.title }}</h3>
+  <p class="journal-card__excerpt">{{ include.excerpt }}</p>
+</article>

@@ -1,0 +1,18 @@
+title: The Interlude State
+tagline: Vintage furniture. Handmade dog beds. One considered pairing.
+description: >-
+  A small furniture studio pairing restored vintage pieces with handmade dog
+  beds, made to belong together without matching exactly.
+url: "https://www.theinterludestate.com"
+baseurl: ""
+
+# Pairing No. 01 section and its menu link. Set to true once listings are ready.
+show_pairing: false
+
+# Mailing list (Kit). The form's fields and styling come from Kit;
+# assets/css/components.css restyles them to match the site.
+kit_subdomain: the-interlude-state
+kit_form_uid: 6c66e88bcc
+
+exclude:
+  - README.md

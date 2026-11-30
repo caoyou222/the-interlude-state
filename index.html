@@ -1,99 +1,100 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="The Interlude State — considered furniture and dog-bed pairings for homes shared with dogs.">
-<title>The Interlude State.</title>
-<link rel="stylesheet" href="assets/css/styles.css">
-</head>
-<body>
-<div class="wrap">
-<header id="site-header">
-  <a class="brand" href="#top">The Interlude State.</a>
-  <nav aria-label="Primary navigation">
-    <a href="#idea">The Idea</a>
-    <a href="#point-of-view">Our Point of View</a>
-    <a href="#studio">The Studio</a>
-    <a href="#journal">Journal</a>
-    <a class="button" href="#newsletter">Join the list</a>
-  </nav>
-  <button class="mobile-toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
-</header>
+---
+layout: default
+slug: home
+css: /assets/css/pages/home.css
+description: Vintage furniture and handmade dog beds, made to belong together. One considered pairing.
+---
 
-<main id="top">
-<section class="hero" id="idea">
-  <div class="hero-copy">
-    <h1>Furniture for<br>the life that<br>happens around it.</h1>
-    <div class="dash"></div>
-    <p>The Interlude State is a small furniture studio creating considered pairings for homes shared with dogs.</p>
-    <p>The studio is drawn to furniture with character, textiles with a point of view, and the quiet details that make a home feel lived in.</p>
-    <p class="tagline">Vintage furniture. Handmade dog beds.<br>One considered pairing.</p>
-    <a class="button" href="#point-of-view">Explore the idea</a>
+<section id="top" class="hero">
+  <div class="hero__lead">
+    <img class="hero__motif" src="{{ '/assets/designs/motif-leaves-ticking.svg' | relative_url }}" alt="" aria-hidden="true">
+    <p class="hand hero__kicker">for homes shared with dogs —</p>
+    <h1 class="display hero__title">Found<br><em>&amp; made</em><br>to belong</h1>
+    <p class="hero__intro">Furniture for the life that happens around it. Vintage furniture, handmade dog beds — one considered pairing.</p>
   </div>
-  <div class="hero-art" aria-hidden="true"><img src="assets/images/illustrations/hero-v10.png" alt=""></div>
-</section>
-
-<section class="features" id="studio">
-  <article class="feature">
-    <div class="feature-art feature-art--found"><img src="assets/images/illustrations/feature-found-and-made.jpg" alt="Vintage armchair being restored beside a handmade pillow-style dog bed"></div>
-    <h2>Found and made.</h2><div class="mini-dash"></div>
-    <p>Vintage pieces restored and reupholstered, paired with dog beds made by hand in small batches.</p>
-  </article>
-  <article class="feature">
-    <div class="feature-art"><img src="assets/images/illustrations/feature-considered-pairings.jpg" alt="Hands comparing complementary upholstery fabrics beside a vintage chair and handmade dog bed"></div>
-    <h2>Considered pairings.</h2><div class="mini-dash"></div>
-    <p>Color, texture, pattern, and form brought together without matching exactly.</p>
-  </article>
-  <article class="feature">
-    <div class="feature-art"><img src="assets/images/illustrations/feature-gives-back.jpg" alt=""></div>
-    <h2>A little goes back.</h2><div class="mini-dash"></div>
-    <p>1% of every sale is set aside for local 501(c)(3) organizations devoted to animal welfare.</p>
-  </article>
-</section>
-
-<section class="info" id="point-of-view">
-  <article class="point">
-    <h2>Our point of view</h2><div class="dash"></div>
-    <p>We believe dogs are part of the home—not an afterthought to it.</p>
-    <p>The Interlude State began with a simple observation: the furniture we love and the things we buy for our dogs rarely seem to belong to the same world.</p>
-    <p>Vintage furniture carries history, character, and a sense of place. The things made for our dogs are often designed around function, but rarely considered as part of the room.</p>
-    <p>We wanted to reconsider that relationship.</p>
-    <p>Each pairing begins with a vintage piece chosen for its character, proportions, and potential, and a textile with a point of view. From there, a dog bed is developed to complement it—not to match exactly, but to establish a quiet relationship between the two.</p>
-    <p>The furniture and bed are never separated. They are one composition, made to live together.</p>
-    <p>Small in scale and intentionally local, The Interlude State works in limited runs, allowing each pairing to be selected, developed, and finished with care. We are interested in beautiful materials, objects with a past, and the everyday rituals that make a house feel like home.</p>
-  </article>
-
-  <div class="right">
-    <article class="pairing">
-      <h2>Why the pairing?</h2><div class="dash"></div>
-      <p>The furniture is part of the room. So is the dog bed.</p>
-      <p>They should be considered with the same care.</p>
-      <p>A pairing isn't about making two objects match. It's about finding the right relationship between them—through fabric, color, texture, proportion, and form.</p>
-      <p>The result is not a matching set, but a considered relationship.</p>
-    </article>
-    <section class="signup" id="newsletter">
-      <h2>The first collection is taking shape.</h2>
-      <p>Join our mailing list for the first look and studio updates.</p>
-
-      <script async data-uid="6c66e88bcc" src="https://the-interlude-state.kit.com/6c66e88bcc/index.js"></script>
-    </section>
+  <div class="hero__art">
+    <img class="hero__drawing" src="{{ '/assets/designs/illustration-chair-and-bed.svg' | relative_url }}" alt="Ink drawing of a vintage armchair with a dog curled in a bed beside it">
+    <p class="hand hero__label">Pairing No. 01</p>
   </div>
 </section>
 
-<section id="journal" aria-hidden="true"></section>
-</main>
-
-<footer>
-  <div class="footer-brand">The Interlude State.<small>Furniture for the life that happens around it.</small></div>
-  <div class="footer-nav">
-    <a href="#idea">The Idea</a><a href="#point-of-view">Our Point of View</a>
-    <a href="#studio">The Studio</a><a href="#journal">Journal</a>
+<section id="studio" class="section" aria-label="How it works">
+  <div class="container grid grid--cards">
+    {% include step-card.html number="one" title="Found" tone="walnut" motif="frond" text="A vintage piece chosen for character, proportion and potential — restored and reupholstered." %}
+    {% include step-card.html number="two" title="Made" tone="oatmeal" motif="dog" text="A small-batch, handmade dog bed, developed to complement the piece — never to match it." %}
+    {% include step-card.html number="three" title="Paired" tone="rose" motif="bed" text="Color, texture, pattern and form brought together. The two are never separated." %}
+    {% include step-card.html number="and" title="Give" title_em="back" tone="lead" big="1%" text="1% of every sale goes to local 501(c)(3) animal welfare organizations." %}
   </div>
-  <div class="footer-meta">© The Interlude State</div>
-</footer>
-</div>
+</section>
 
-<script src="assets/js/main.js"></script>
-</body>
-</html>
+{% if site.show_pairing %}
+<section id="pairing" class="section section--tight-top">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="display section-head__title">Pairing <em>No. 01</em></h2>
+      <p class="hand section-head__note">first look, coming soon</p>
+    </div>
+    <div class="pairing">
+      <figure class="pairing__hero">
+        <img src="{{ '/assets/images/pairing-01-chair.jpg' | relative_url }}" alt="Restored walnut wishbone-style chair with a black and ochre dotted-circle seat, beside a linen curtain in afternoon light">
+        {% include hang-tag.html eyebrow="" name="[Name]" note="Chair &amp; bed" class="pairing__tag" %}
+      </figure>
+      <div class="pairing__side">
+        <div class="placeholder" role="img" aria-label="Photo to come: hands comparing upholstery fabrics"><span class="placeholder__cap">[Photo] Hands comparing fabrics</span></div>
+        <div class="pairing__pair">
+          <div class="pairing__details">
+            <span class="hand">the details</span>
+            <span>[Piece, era]<br>[Textile, colorway]<br>[Bed size]<br>[Edition] · [YOUR PRICE]</span>
+          </div>
+          <div class="placeholder placeholder--light" role="img" aria-label="Photo to come: the dog bed, close up"><span class="placeholder__cap">[Photo] The bed</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section id="pov" class="pov">
+  <img class="pov__motif" src="{{ '/assets/designs/motif-leaves-walnut.svg' | relative_url }}" alt="" aria-hidden="true">
+  <div class="container pov__inner">
+    <div>
+      <p class="hand pov__kicker">our point of view</p>
+      <h2 class="display pov__title">Dogs are part of the home, <em>not an afterthought.</em></h2>
+    </div>
+    <div class="pov__body">
+      <p>The furniture we love and the things we buy for our dogs rarely feel like they belong together.</p>
+      <p>So each pairing starts with a vintage piece, chosen for character, proportion and potential, and a textile with a point of view. The bed is developed to complement it — and the two are never separated.</p>
+      {% if site.show_pairing %}<a class="btn btn--linen" href="#pairing">See the first pairing</a>{% else %}<a class="btn btn--linen" href="#newsletter">Get the first look</a>{% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="why">
+  <div class="container">
+    <h2 id="why" class="display section-title">Why <em>the pairing?</em></h2>
+    <p class="section-lede">The right relationship between two objects. A considered relationship — not a matching set.</p>
+    <div class="swatches">
+      <figure class="swatch"><div class="swatch__shape swatch__shape--fabric"></div><figcaption class="hand">fabric</figcaption></figure>
+      <figure class="swatch"><div class="swatch__shape swatch__shape--color"></div><figcaption class="hand">color</figcaption></figure>
+      <figure class="swatch"><div class="swatch__shape swatch__shape--texture"></div><figcaption class="hand">texture</figcaption></figure>
+      <figure class="swatch"><div class="swatch__shape swatch__shape--proportion"><span></span><span></span></div><figcaption class="hand">proportion</figcaption></figure>
+      <figure class="swatch"><div class="swatch__shape swatch__shape--form"></div><figcaption class="hand">form</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="journal" class="section section--tight-top">
+  <div class="container">
+    <div class="section-head section-head--ruled">
+      <h2 class="display section-head__title section-head__title--sm">Journal</h2>
+      <p class="hand section-head__note">finds, fabrics &amp; the dogs who test everything</p>
+    </div>
+    <div class="grid grid--thirds">
+      {% include journal-card.html title="[Entry title — a find]" excerpt="[Short excerpt]" image="/assets/images/pairing-01-chair.jpg" %}
+      {% include journal-card.html title="[Entry title — a textile]" excerpt="[Short excerpt]" %}
+      {% include journal-card.html title="[Entry title — a dog]" excerpt="[Short excerpt]" %}
+    </div>
+  </div>
+</section>
+
+{% include signup.html %}

@@ -1,0 +1,14 @@
+{% comment %}
+  Colour-block card. Usage:
+  {% include step-card.html number="one" title="Found" tone="walnut" motif="frond" text="…" %}
+  tone: walnut | oatmeal | rose | lead
+{% endcomment %}
+<article class="step-card step-card--{{ include.tone }}">
+  {% if include.motif %}<img class="step-card__motif step-card__motif--{{ include.motif }}" src="{{ '/assets/designs/motif-' | append: include.motif | append: '.svg' | relative_url }}" alt="" aria-hidden="true">{% endif %}
+  {% if include.big %}<p class="display step-card__big" aria-hidden="true">{{ include.big }}</p>{% endif %}
+  <p class="hand step-card__number">{{ include.number }}</p>
+  <div class="step-card__body">
+    <h3 class="display step-card__title">{{ include.title }}{% if include.title_em %} <em>{{ include.title_em }}</em>{% endif %}</h3>
+    <p>{{ include.text }}</p>
+  </div>
+</article>

@@ -1,0 +1,48 @@
+/* Base — reset, typography, helpers */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; overflow-x: clip; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--walnut);
+  background-color: var(--linen);
+  background-image: radial-gradient(rgba(59, 46, 38, .05) 1px, transparent 1.3px);
+  background-size: 6px 6px;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; }
+p, h1, h2, h3, figure { margin: 0; }
+
+a { color: var(--walnut); }
+a:hover { color: var(--ticking); }
+:focus-visible { outline: 2px solid var(--ticking); outline-offset: 3px; }
+
+/* Display: tall stacked capitals, with an italic partner word */
+.display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: .84;
+  letter-spacing: -0.01em;
+}
+.display em { font-weight: 500; }
+
+/* Handwritten notes */
+.hand { font-family: var(--font-hand); font-weight: 500; }
+
+.skip-link {
+  position: absolute; left: 12px; top: -60px; z-index: 10;
+  background: var(--walnut); color: var(--linen); padding: 10px 16px;
+}
+.skip-link:focus { top: 12px; }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}

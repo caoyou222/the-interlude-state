@@ -1,0 +1,30 @@
+/* Design tokens — The Interlude State
+   Palette is drawn from the materials of a pairing. */
+:root {
+  /* Colour */
+  --linen: #ECE5D8;        /* ground — the room's light */
+  --oatmeal: #CFC3AE;      /* panels — upholstery */
+  --walnut: #3B2E26;       /* text and lines — the frame */
+  --walnut-tint: #46382F;
+  --ticking: #3E4F66;      /* lead colour — the dog bed */
+  --ticking-tint: #4A5C74;
+  --rose: #D9B9A7;         /* soft secondary — old plaster */
+  --rose-tint: #CFAE9B;
+  --ochre: #C29756;        /* accent, small doses — brass */
+  --muted: #5E5047;        /* secondary text on linen */
+  --footer-legal: #E2D6CF;
+  --placeholder-1: #CFC4B1;
+  --placeholder-2: #D9D1C2;
+  --placeholder-3: #E3DAC9;
+
+  /* Type */
+  --font-display: "Archivo Narrow", "Arial Narrow", sans-serif;
+  --font-hand: "Caveat", cursive;
+  --font-body: "Karla", system-ui, sans-serif;
+
+  /* Space */
+  --gutter: clamp(20px, 4vw, 56px);
+  --section: clamp(64px, 8vw, 112px);
+  --max: 1360px;
+  --gap: 18px;
+}
