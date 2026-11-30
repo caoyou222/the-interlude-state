@@ -2,99 +2,79 @@
 layout: default
 slug: home
 css: /assets/css/pages/home.css
-description: Vintage furniture and handmade dog beds, made to belong together. One considered pairing.
+description: A vintage chair, restored. A dog bed, made to sit beside it. Small-batch pairings from The Interlude State.
 ---
 
 <section id="top" class="hero">
   <div class="hero__lead">
-    <img class="hero__motif" src="{{ '/assets/designs/motif-leaves-ticking.svg' | relative_url }}" alt="" aria-hidden="true">
     <p class="hand hero__kicker">for homes shared with dogs —</p>
-    <h1 class="display hero__title">Found<br><em>&amp; made</em><br>to belong</h1>
-    <p class="hero__intro">Furniture for the life that happens around it. Vintage furniture, handmade dog beds — one considered pairing.</p>
+    <h1 class="display hero__title">Found <em>&amp; made</em><br>to belong</h1>
+    <p class="hero__intro">A vintage chair, restored. A dog bed, made to sit beside it.</p>
   </div>
   <div class="hero__art">
     <img class="hero__drawing" src="{{ '/assets/designs/illustration-chair-and-bed.svg' | relative_url }}" alt="Ink drawing of a vintage armchair with a dog curled in a bed beside it">
-    <p class="hand hero__label">Pairing No. 01</p>
   </div>
 </section>
 
-<section id="studio" class="section" aria-label="How it works">
-  <div class="container grid grid--cards">
-    {% include step-card.html number="one" title="Found" tone="walnut" motif="frond" text="A vintage piece chosen for character, proportion and potential — restored and reupholstered." %}
-    {% include step-card.html number="two" title="Made" tone="oatmeal" motif="dog" text="A small-batch, handmade dog bed, developed to complement the piece — never to match it." %}
-    {% include step-card.html number="three" title="Paired" tone="rose" motif="bed" text="Color, texture, pattern and form brought together. The two are never separated." %}
-    {% include step-card.html number="and" title="Give" title_em="back" tone="lead" big="1%" text="1% of every sale goes to local 501(c)(3) animal welfare organizations." %}
+<section class="section" aria-label="The idea">
+  <div class="container container--narrow idea">
+    <div>
+      <p class="hand idea__kicker">the idea —</p>
+      <p class="idea__text">The chair you love and the bed your dog sleeps in rarely look like they belong together. So I make them as a pair, from the first fabric swatch to the last stitch.</p>
+      {% if site.owner_name != "" %}<p class="hand idea__signature">— {{ site.owner_name }}</p>{% endif %}
+    </div>
+    <dl class="idea__steps">
+      <div><dt class="display">Found</dt><dd>Vintage pieces with good bones, restored by hand.</dd></div>
+      <div><dt class="display">Made</dt><dd>A small-batch bed, sewn to sit beside it.</dd></div>
+      <div><dt class="display">Paired</dt><dd>Chosen together. Sold together. Never apart.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section--tight-top" aria-label="From the studio">
+  <div class="container container--narrow studio">
+    <figure class="studio__photo">
+      <img src="{{ '/assets/images/pairing-01-chair.jpg' | relative_url }}" alt="Restored walnut wishbone-style chair with a black and ochre dotted-circle seat, beside a linen curtain in afternoon light">
+    </figure>
+    <div class="studio__caption">
+      <p class="hand studio__note">the first chair —<br>restored, reupholstered,<br>waiting for its bed.</p>
+      <p class="studio__text">Each pairing is one of a kind, made in small batches, close to home.</p>
+    </div>
   </div>
 </section>
 
 {% if site.show_pairing %}
 <section id="pairing" class="section section--tight-top">
-  <div class="container">
+  <div class="container container--narrow">
     <div class="section-head">
       <h2 class="display section-head__title">Pairing <em>No. 01</em></h2>
-      <p class="hand section-head__note">first look, coming soon</p>
     </div>
     <div class="pairing">
       <figure class="pairing__hero">
-        <img src="{{ '/assets/images/pairing-01-chair.jpg' | relative_url }}" alt="Restored walnut wishbone-style chair with a black and ochre dotted-circle seat, beside a linen curtain in afternoon light">
-        {% include hang-tag.html eyebrow="" name="[Name]" note="Chair &amp; bed" class="pairing__tag" %}
+        <img src="{{ '/assets/images/pairing-01-chair.jpg' | relative_url }}" alt="">
+        {% include hang-tag.html name="[Name]" note="Chair &amp; bed" class="pairing__tag" %}
       </figure>
-      <div class="pairing__side">
-        <div class="placeholder" role="img" aria-label="Photo to come: hands comparing upholstery fabrics"><span class="placeholder__cap">[Photo] Hands comparing fabrics</span></div>
-        <div class="pairing__pair">
-          <div class="pairing__details">
-            <span class="hand">the details</span>
-            <span>[Piece, era]<br>[Textile, colorway]<br>[Bed size]<br>[Edition] · [YOUR PRICE]</span>
-          </div>
-          <div class="placeholder placeholder--light" role="img" aria-label="Photo to come: the dog bed, close up"><span class="placeholder__cap">[Photo] The bed</span></div>
-        </div>
+      <div class="pairing__details">
+        <span class="hand">the details</span>
+        <span>[Piece, era]<br>[Textile, colorway]<br>[Bed size]<br>[Edition] · [YOUR PRICE]</span>
       </div>
     </div>
   </div>
 </section>
 {% endif %}
 
-<section id="pov" class="pov">
-  <img class="pov__motif" src="{{ '/assets/designs/motif-leaves-walnut.svg' | relative_url }}" alt="" aria-hidden="true">
-  <div class="container pov__inner">
-    <div>
-      <p class="hand pov__kicker">our point of view</p>
-      <h2 class="display pov__title">Dogs are part of the home, <em>not an afterthought.</em></h2>
-    </div>
-    <div class="pov__body">
-      <p>The furniture we love and the things we buy for our dogs rarely feel like they belong together.</p>
-      <p>So each pairing starts with a vintage piece, chosen for character, proportion and potential, and a textile with a point of view. The bed is developed to complement it — and the two are never separated.</p>
-      {% if site.show_pairing %}<a class="btn btn--linen" href="#pairing">See the first pairing</a>{% else %}<a class="btn btn--linen" href="#newsletter">Get the first look</a>{% endif %}
-    </div>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="why">
-  <div class="container">
-    <h2 id="why" class="display section-title">Why <em>the pairing?</em></h2>
-    <p class="section-lede">The right relationship between two objects. A considered relationship — not a matching set.</p>
-    <div class="swatches">
-      <figure class="swatch"><div class="swatch__shape swatch__shape--fabric"></div><figcaption class="hand">fabric</figcaption></figure>
-      <figure class="swatch"><div class="swatch__shape swatch__shape--color"></div><figcaption class="hand">color</figcaption></figure>
-      <figure class="swatch"><div class="swatch__shape swatch__shape--texture"></div><figcaption class="hand">texture</figcaption></figure>
-      <figure class="swatch"><div class="swatch__shape swatch__shape--proportion"><span></span><span></span></div><figcaption class="hand">proportion</figcaption></figure>
-      <figure class="swatch"><div class="swatch__shape swatch__shape--form"></div><figcaption class="hand">form</figcaption></figure>
-    </div>
-  </div>
-</section>
-
+{% if site.show_journal %}
 <section id="journal" class="section section--tight-top">
-  <div class="container">
+  <div class="container container--narrow">
     <div class="section-head section-head--ruled">
       <h2 class="display section-head__title section-head__title--sm">Journal</h2>
       <p class="hand section-head__note">finds, fabrics &amp; the dogs who test everything</p>
     </div>
     <div class="grid grid--thirds">
-      {% include journal-card.html title="[Entry title — a find]" excerpt="[Short excerpt]" image="/assets/images/pairing-01-chair.jpg" %}
-      {% include journal-card.html title="[Entry title — a textile]" excerpt="[Short excerpt]" %}
-      {% include journal-card.html title="[Entry title — a dog]" excerpt="[Short excerpt]" %}
+      {% include journal-card.html title="[Entry title]" excerpt="[Short excerpt]" image="/assets/images/pairing-01-chair.jpg" %}
     </div>
   </div>
 </section>
+{% endif %}
 
 {% include signup.html %}

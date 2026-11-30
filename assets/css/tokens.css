@@ -26,5 +26,6 @@
   --gutter: clamp(20px, 4vw, 56px);
   --section: clamp(64px, 8vw, 112px);
   --max: 1360px;
+  --narrow: 1008px;
   --gap: 18px;
 }

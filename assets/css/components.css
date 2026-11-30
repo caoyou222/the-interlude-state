@@ -22,33 +22,6 @@
     var(--ticking) 24px 32px, transparent 32px 36px, var(--ticking) 36px 38px,
     transparent 38px 64px);
 }
-.ticking--faint {
-  background-image: repeating-linear-gradient(90deg,
-    transparent 0 22px, rgba(236, 229, 216, .16) 22px 25px);
-}
-
-/* Colour-block step cards */
-.step-card {
-  position: relative; overflow: hidden; aspect-ratio: 3 / 4; padding: 28px;
-  display: flex; flex-direction: column; justify-content: space-between;
-}
-.step-card > * { position: relative; }
-.step-card--walnut { background: var(--walnut); color: var(--linen); }
-.step-card--oatmeal { background: var(--oatmeal); }
-.step-card--rose { background: var(--rose); }
-.step-card--lead { color: var(--linen); background-color: var(--ticking); }
-.step-card--lead { background-image: repeating-linear-gradient(90deg, transparent 0 22px, rgba(236, 229, 216, .16) 22px 25px); }
-.step-card__number { font-size: 26px; }
-.step-card__title { font-size: 64px; }
-.step-card__body p { margin-top: 14px; font-size: 15px; line-height: 1.5; }
-.step-card__motif { position: absolute; pointer-events: none; }
-.step-card__motif--frond { right: -40px; bottom: -40px; width: 240px; }
-.step-card__motif--dog { right: -30px; top: -30px; width: 220px; }
-.step-card__motif--bed { left: -30px; bottom: -50px; width: 260px; }
-.step-card__big {
-  position: absolute; right: -14px; top: 10px;
-  font-size: 190px; color: var(--ticking-tint);
-}
 
 /* Hang tag */
 .hang-tag {
@@ -82,13 +55,13 @@
 
 /* Sign-up card */
 .signup {
-  position: relative; background: var(--rose); padding: clamp(40px, 6vw, 80px);
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
-  gap: 32px 64px; align-items: end;
+  position: relative; background: var(--rose); padding: clamp(36px, 5vw, 64px);
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 28px 56px; align-items: end;
 }
-.signup__title { font-size: clamp(52px, 6vw, 92px); }
+.signup__title { font-size: clamp(44px, 4.4vw, 64px); }
 .signup__form { display: flex; flex-direction: column; gap: 10px; }
-.signup__note { margin-bottom: 6px; font-size: 28px; }
+.signup__note { margin-bottom: 6px; font-size: 26px; line-height: 1.2; }
 .hang-tag { transition: transform .3s ease; }
 .hang-tag.is-lifted { transform: rotate(2deg) translateY(-4px); }
 

@@ -1,15 +1,14 @@
 <footer class="site-footer">
-  <div class="container">
-    <div class="site-footer__top">
+  <div class="ticking site-footer__band" aria-hidden="true"></div>
+  <div class="site-footer__inner">
+    <div class="container site-footer__top">
+      <p class="display site-footer__wordmark">The Interlude <em>State</em></p>
       <p class="hand site-footer__tagline">{{ site.tagline }}</p>
-      <nav class="site-footer__nav" aria-label="Footer">
-        {% for item in site.data.navigation %}
-    {% if item.needs_pairing and site.show_pairing != true %}{% continue %}{% endif %}
-        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
-        {% endfor %}
-      </nav>
+      {% if site.instagram != "" %}<a href="https://www.instagram.com/{{ site.instagram }}/">Instagram</a>{% endif %}
     </div>
-    <p class="display site-footer__wordmark" aria-hidden="true">The Interlude <em>State</em></p>
-    <p class="site-footer__legal">© {{ site.time | date: '%Y' }} {{ site.title }}</p>
+    <div class="container site-footer__meta">
+      <span>1% of every sale goes to local animal rescues.</span>
+      <span>© {{ site.time | date: '%Y' }} {{ site.title }}</span>
+    </div>
   </div>
 </footer>

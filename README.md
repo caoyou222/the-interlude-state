@@ -5,17 +5,15 @@ A static site built with Jekyll, which GitHub Pages runs automatically on every 
 ## Structure
 
 ```
-_config.yml            Site title, tagline, Kit form settings
-_data/navigation.yml   Menu links (used by header and footer)
+_config.yml            Site title, tagline, your name, Instagram, section on/off switches, Kit form
 _layouts/default.html  The page shell every page uses
 _includes/             Shared templates
   head.html            <head>: meta, fonts, stylesheets
-  header.html          Wordmark + menu
+  header.html          Wordmark + Join the list
   footer.html          Footer
   signup.html          Mailing-list card
-  hang-tag.html        Hang tag  {% include hang-tag.html name="…" note="…" %}
-  step-card.html       Colour-block card
-  journal-card.html    Journal teaser card
+  hang-tag.html        Hang tag (used by the Pairing section)
+  journal-card.html    Journal teaser card (used by the Journal section)
 index.html             Home page content
 assets/
   css/
@@ -24,7 +22,7 @@ assets/
     layout.css         Containers, grids, header, footer
     components.css     Buttons, ticking stripe, cards, tags, sign-up
     pages/home.css     Home-only styles
-  designs/             Illustrations, motifs, favicon (SVG)
+  designs/             Illustrations and favicon (SVG)
   images/              Photography
   js/main.js           Small interactions
   images/illustrations/ Earlier illustrations (kept, not used on the new home page)
@@ -45,6 +43,12 @@ css: /assets/css/pages/about.css   # optional
 ```
 
 The header, footer and styles come from the shared templates automatically.
+
+## Settings in `_config.yml`
+
+- `owner_name`: your first name, shown as the handwritten signature
+- `instagram`: your handle (no @), shown in the footer
+- `show_pairing` / `show_journal`: turn those sections on when they're ready
 
 ## Mailing list
 

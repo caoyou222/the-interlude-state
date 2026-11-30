@@ -1,76 +1,62 @@
 /* Home page */
 
 /* Hero */
-.hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); min-height: 720px; }
+.hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); }
 .hero__lead {
-  position: relative; overflow: hidden; min-height: 560px;
+  min-height: 460px; padding: clamp(40px, 5vw, 72px);
   background: var(--ticking); color: var(--linen);
-  padding: clamp(32px, 5vw, 64px);
   display: flex; flex-direction: column; justify-content: flex-end;
 }
-.hero__lead > * { position: relative; }
-.hero__motif { position: absolute !important; right: -90px; top: -70px; width: 520px; }
-.hero__kicker { margin-bottom: 18px; font-size: 30px; color: var(--rose); }
-.hero__title { font-size: clamp(76px, 11vw, 168px); }
-.hero__intro { margin-top: 28px; max-width: 420px; font-size: 17px; }
+.hero__kicker { margin-bottom: 14px; font-size: 26px; color: var(--rose); }
+.hero__title { font-size: clamp(56px, 6vw, 92px); line-height: .88; }
+.hero__intro { margin-top: 22px; max-width: 380px; font-size: 17px; }
 .hero__art {
-  position: relative; overflow: hidden; min-height: 560px; padding: 40px;
-  background: var(--rose); display: flex; align-items: center; justify-content: center;
+  min-height: 460px; padding: 40px; background: var(--rose);
+  display: flex; align-items: center; justify-content: center;
 }
-.hero__drawing { width: 100%; max-width: 600px; }
-.hero__label { position: absolute; right: 28px; bottom: 18px; font-size: 26px; transform: rotate(-4deg); }
+.hero__drawing { width: 100%; max-width: 480px; }
 
-/* Pairing spread */
-.pairing { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: var(--gap); }
+/* The idea */
+.idea {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 48px 96px; align-items: start;
+}
+.idea__kicker { margin-bottom: 16px; font-size: 26px; color: var(--ticking); }
+.idea__text { font-size: clamp(22px, 2.2vw, 28px); line-height: 1.45; }
+.idea__signature { margin-top: 24px; font-size: 34px; }
+.idea__steps { margin: 0; padding-top: 8px; }
+.idea__steps > div {
+  display: grid; grid-template-columns: 112px 1fr; gap: 16px; align-items: baseline;
+  padding: 18px 0; border-top: 1px solid var(--oatmeal);
+}
+.idea__steps > div:last-child { border-bottom: 1px solid var(--oatmeal); }
+.idea__steps dt { font-size: 32px; }
+.idea__steps dd { margin: 0; line-height: 1.5; }
+
+/* From the studio */
+.studio {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 32px 64px; align-items: end;
+}
+.studio__photo { aspect-ratio: 4 / 5; overflow: hidden; background: var(--placeholder-2); }
+.studio__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+.studio__caption { padding-bottom: 12px; }
+.studio__note { font-size: 34px; line-height: 1.2; transform: rotate(-2deg); transform-origin: left; }
+.studio__text { margin-top: 28px; max-width: 360px; font-size: 15px; line-height: 1.6; color: var(--muted); }
+
+/* Pairing (hidden until show_pairing is true) */
+.pairing { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: var(--gap); }
 .pairing__hero { position: relative; overflow: hidden; aspect-ratio: 1 / 1; background: var(--placeholder-2); }
 .pairing__hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%; }
 .pairing__tag { position: absolute; top: 28px; right: 28px; }
-.pairing__side { display: grid; grid-template-rows: 1fr 1fr; gap: var(--gap); }
-.pairing__pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
 .pairing__details {
   min-height: 240px; padding: 22px; background: var(--walnut); color: var(--linen);
-  display: flex; flex-direction: column; justify-content: space-between;
-  font-size: 14px; line-height: 1.7;
+  display: flex; flex-direction: column; justify-content: space-between; font-size: 14px; line-height: 1.7;
 }
 .pairing__details .hand { font-size: 24px; line-height: 1.2; }
 
-/* Point of view */
-.pov { position: relative; overflow: hidden; background: var(--walnut); color: var(--linen); }
-.pov__motif { position: absolute; left: -80px; bottom: -90px; width: 460px; }
-.pov__inner {
-  position: relative; max-width: 1240px; padding-block: clamp(80px, 10vw, 140px);
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
-  gap: 48px 96px; align-items: center;
-}
-.pov__kicker { margin-bottom: 18px; font-size: 30px; color: var(--oatmeal); }
-.pov__title { font-size: clamp(56px, 7vw, 108px); }
-.pov__title em { color: var(--rose); }
-.pov__body { font-size: 17px; line-height: 1.65; }
-.pov__body p + p { margin-top: 18px; }
-.pov__body .btn { margin-top: 30px; min-height: 52px; padding: 0 26px; }
-
-/* Why the pairing — painted swatches */
-.swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 28px 20px; align-items: end; }
-.swatch { text-align: center; }
-.swatch figcaption { margin-top: 10px; font-size: 28px; }
-.swatch__shape { height: 170px; }
-.swatch__shape--fabric { background: var(--ticking); border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%; }
-.swatch__shape--color { background: var(--rose); border-radius: 50% 50% 12px 12px; }
-.swatch__shape--texture {
-  border-radius: 18px; background-color: var(--oatmeal);
-  background-image: repeating-linear-gradient(90deg, transparent 0 16px, var(--ochre) 16px 20px);
-}
-.swatch__shape--proportion { display: flex; align-items: flex-end; justify-content: center; gap: 10px; }
-.swatch__shape--proportion span:first-child { width: 44%; height: 100%; background: var(--walnut); border-radius: 40px 40px 6px 6px; }
-.swatch__shape--proportion span:last-child { width: 44%; height: 32%; background: var(--ochre); border-radius: 30px; }
-.swatch__shape--form { background: var(--ochre); border-radius: 50%; }
-
 @media (max-width: 560px) {
-  .hero__motif { width: 360px; right: -120px; }
-  .pairing__tag { transform: rotate(6deg) scale(.8); transform-origin: top right; }
-  .pairing__pair { grid-template-columns: 1fr; }
-  .step-card { aspect-ratio: auto; min-height: 320px; }
-  .hero__lead { min-height: 0; padding-top: 72px; }
-  .hero__art { min-height: 340px; padding: 24px; }
-  .pairing__side { grid-template-rows: auto; }
+  .hero__lead { min-height: 0; padding-top: 64px; }
+  .hero__art { min-height: 300px; padding: 24px; }
+  .idea__steps > div { grid-template-columns: 96px 1fr; }
 }
