@@ -1,11 +1,13 @@
 <section id="newsletter" class="section section--tight-top">
-  <div class="container"><div class="signup">
-    <h2 class="display signup__title">The first collection <em>is taking shape</em></h2>
-    <div class="signup__form">
-      <p class="hand signup__note">join the list for the first look &amp; studio updates</p>
-      {% if site.kit_form_uid %}
-      <script async data-uid="{{ site.kit_form_uid }}" src="https://{{ site.kit_subdomain }}.kit.com/{{ site.kit_form_uid }}/index.js"></script>
-      {% endif %}
+  <div class="container container--narrow">
+    <div class="signup">
+      <h2 class="display signup__title">The first pairing <em>is almost ready</em></h2>
+      <div class="signup__form">
+        <p class="hand signup__note">be the first to see it — and the dog who approved it</p>
+        {% if site.kit_form_uid %}
+        <script async data-uid="{{ site.kit_form_uid }}" src="https://{{ site.kit_subdomain }}.kit.com/{{ site.kit_form_uid }}/index.js"></script>
+        {% endif %}
+      </div>
     </div>
-  </div></div>
+  </div>
 </section>
