@@ -2,6 +2,7 @@
   <a class="wordmark" href="{{ '/' | relative_url }}">The Interlude <em>State</em></a>
   <nav class="site-nav" aria-label="Primary">
     {% for item in site.data.navigation %}
+    {% if item.needs_pairing and site.show_pairing != true %}{% continue %}{% endif %}
     <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
     {% endfor %}
     <a class="btn btn--lead" href="{{ '/#newsletter' | relative_url }}">Join the list</a>

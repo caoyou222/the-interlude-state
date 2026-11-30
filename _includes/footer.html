@@ -4,6 +4,7 @@
       <p class="hand site-footer__tagline">{{ site.tagline }}</p>
       <nav class="site-footer__nav" aria-label="Footer">
         {% for item in site.data.navigation %}
+    {% if item.needs_pairing and site.show_pairing != true %}{% continue %}{% endif %}
         <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
         {% endfor %}
       </nav>

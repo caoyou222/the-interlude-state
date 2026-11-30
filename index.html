@@ -27,6 +27,7 @@ description: Vintage furniture and handmade dog beds, made to belong together. O
   </div>
 </section>
 
+{% if site.show_pairing %}
 <section id="pairing" class="section section--tight-top">
   <div class="container">
     <div class="section-head">
@@ -51,6 +52,7 @@ description: Vintage furniture and handmade dog beds, made to belong together. O
     </div>
   </div>
 </section>
+{% endif %}
 
 <section id="pov" class="pov">
   <img class="pov__motif" src="{{ '/assets/designs/motif-leaves-walnut.svg' | relative_url }}" alt="" aria-hidden="true">
@@ -62,7 +64,7 @@ description: Vintage furniture and handmade dog beds, made to belong together. O
     <div class="pov__body">
       <p>The furniture we love and the things we buy for our dogs rarely feel like they belong together.</p>
       <p>So each pairing starts with a vintage piece, chosen for character, proportion and potential, and a textile with a point of view. The bed is developed to complement it — and the two are never separated.</p>
-      <a class="btn btn--linen" href="#pairing">See the first pairing</a>
+      {% if site.show_pairing %}<a class="btn btn--linen" href="#pairing">See the first pairing</a>{% else %}<a class="btn btn--linen" href="#newsletter">Get the first look</a>{% endif %}
     </div>
   </div>
 </section>

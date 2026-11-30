@@ -6,6 +6,9 @@ description: >-
 url: "https://www.theinterludestate.com"
 baseurl: ""
 
+# Pairing No. 01 section and its menu link. Set to true once listings are ready.
+show_pairing: false
+
 # Mailing list (Kit). The form's fields and styling come from Kit;
 # assets/css/components.css restyles them to match the site.
 kit_subdomain: the-interlude-state
