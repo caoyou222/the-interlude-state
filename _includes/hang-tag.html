@@ -1,0 +1,10 @@
+{% comment %}
+  Hang tag. Usage:
+  {% include hang-tag.html eyebrow="Pairing No. 01" name="[Name]" note="Chair & bed" %}
+{% endcomment %}
+<div class="hang-tag{% if include.class %} {{ include.class }}{% endif %}">
+  <span class="hang-tag__hole" aria-hidden="true"></span>
+  {% if include.eyebrow %}<span class="hang-tag__eyebrow">{{ include.eyebrow }}</span>{% endif %}
+  <span class="hand hang-tag__name">{{ include.name }}</span>
+  {% if include.note %}<span class="hang-tag__note">{{ include.note }}</span>{% endif %}
+</div>

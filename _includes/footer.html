@@ -1,0 +1,14 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <p class="hand site-footer__tagline">{{ site.tagline }}</p>
+      <nav class="site-footer__nav" aria-label="Footer">
+        {% for item in site.data.navigation %}
+        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+    <p class="display site-footer__wordmark" aria-hidden="true">The Interlude <em>State</em></p>
+    <p class="site-footer__legal">© {{ site.time | date: '%Y' }} {{ site.title }}</p>
+  </div>
+</footer>

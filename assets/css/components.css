@@ -1,0 +1,113 @@
+/* Components — reusable across pages */
+
+/* Buttons: square, flat */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 0 22px; border: 0;
+  font: inherit; font-weight: 500; text-decoration: none; cursor: pointer;
+}
+.btn--lead { background: var(--ticking); color: var(--linen); }
+.btn--lead:hover { background: var(--ticking-tint); color: var(--linen); }
+.btn--walnut { background: var(--walnut); color: var(--linen); }
+.btn--walnut:hover { background: var(--walnut-tint); color: var(--linen); }
+.btn--linen { background: var(--linen); color: var(--walnut); }
+.btn--linen:hover { background: var(--oatmeal); color: var(--walnut); }
+
+/* Ticking stripe — the brand's signature. Always vertical, one per view,
+   never behind text. */
+.ticking {
+  background-color: var(--linen);
+  background-image: repeating-linear-gradient(90deg,
+    transparent 0 18px, var(--ticking) 18px 20px, transparent 20px 24px,
+    var(--ticking) 24px 32px, transparent 32px 36px, var(--ticking) 36px 38px,
+    transparent 38px 64px);
+}
+.ticking--faint {
+  background-image: repeating-linear-gradient(90deg,
+    transparent 0 22px, rgba(236, 229, 216, .16) 22px 25px);
+}
+
+/* Colour-block step cards */
+.step-card {
+  position: relative; overflow: hidden; aspect-ratio: 3 / 4; padding: 28px;
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.step-card > * { position: relative; }
+.step-card--walnut { background: var(--walnut); color: var(--linen); }
+.step-card--oatmeal { background: var(--oatmeal); }
+.step-card--rose { background: var(--rose); }
+.step-card--lead { color: var(--linen); background-color: var(--ticking); }
+.step-card--lead { background-image: repeating-linear-gradient(90deg, transparent 0 22px, rgba(236, 229, 216, .16) 22px 25px); }
+.step-card__number { font-size: 26px; }
+.step-card__title { font-size: 64px; }
+.step-card__body p { margin-top: 14px; font-size: 15px; line-height: 1.5; }
+.step-card__motif { position: absolute; pointer-events: none; }
+.step-card__motif--frond { right: -40px; bottom: -40px; width: 240px; }
+.step-card__motif--dog { right: -30px; top: -30px; width: 220px; }
+.step-card__motif--bed { left: -30px; bottom: -50px; width: 260px; }
+.step-card__big {
+  position: absolute; right: -14px; top: 10px;
+  font-size: 190px; color: var(--ticking-tint);
+}
+
+/* Hang tag */
+.hang-tag {
+  width: 150px; height: 190px; padding: 0 12px;
+  background: var(--linen); border-radius: 75px 75px 14px 14px;
+  box-shadow: 0 10px 24px rgba(59, 46, 38, .18);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 4px; text-align: center; transform: rotate(6deg);
+}
+.hang-tag__hole { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--walnut); margin-bottom: 10px; }
+.hang-tag__eyebrow, .hang-tag__note { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+.hang-tag__eyebrow:empty { display: none; }
+.hang-tag__name { font-size: 34px; line-height: 1; }
+
+/* Photo placeholders (until real photography is in) */
+.placeholder {
+  display: flex; align-items: flex-end; padding: 18px; min-height: 240px;
+  background: var(--placeholder-1);
+}
+.placeholder--light { background: var(--placeholder-3); }
+.placeholder__cap { background: var(--linen); padding: 5px 10px; font-size: 12px; }
+
+/* Journal card */
+.journal-card__media { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--placeholder-2); }
+.journal-card:nth-child(3n+1) .journal-card__media { background: var(--placeholder-1); }
+.journal-card:nth-child(3n) .journal-card__media { background: var(--placeholder-3); }
+.journal-card__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transition: transform .4s ease; }
+.journal-card__media:hover img { transform: scale(1.03); }
+.journal-card__title { margin: 16px 0 6px; font-size: 18px; font-weight: 500; }
+.journal-card__excerpt { font-size: 14px; color: var(--muted); }
+
+/* Sign-up card */
+.signup {
+  position: relative; background: var(--rose); padding: clamp(40px, 6vw, 80px);
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 32px 64px; align-items: end;
+}
+.signup__title { font-size: clamp(52px, 6vw, 92px); }
+.signup__form { display: flex; flex-direction: column; gap: 10px; }
+.signup__note { margin-bottom: 6px; font-size: 28px; }
+.hang-tag { transition: transform .3s ease; }
+.hang-tag.is-lifted { transform: rotate(2deg) translateY(-4px); }
+
+/* Kit form, restyled to match */
+.signup .formkit-form { max-width: none !important; background: transparent !important; border: 0 !important; font-family: var(--font-body) !important; }
+.signup .formkit-form [data-style="clean"], .signup .formkit-form .formkit-background { padding: 0 !important; background: transparent !important; }
+.signup .formkit-fields { display: flex !important; flex-wrap: wrap; gap: 10px; margin: 0 !important; }
+.signup .formkit-field { flex: 1 1 220px; margin: 0 !important; }
+.signup .formkit-input {
+  min-height: 54px !important; padding: 0 16px !important; width: 100% !important;
+  font: inherit !important; font-size: 16px !important; color: var(--walnut) !important;
+  border: 2px solid var(--walnut) !important; border-radius: 0 !important; background: var(--linen) !important;
+}
+.signup .formkit-submit {
+  min-height: 54px !important; margin: 0 !important; padding: 0 !important;
+  border-radius: 0 !important; background: var(--walnut) !important; color: var(--linen) !important;
+  font: inherit !important; font-weight: 500 !important; font-size: 16px !important;
+}
+.signup .formkit-submit > span { padding: 0 30px !important; }
+.signup .formkit-submit:hover { background: var(--walnut-tint) !important; }
+.signup .formkit-guarantee, .signup .formkit-powered-by-convertkit-container { font-size: 12px !important; color: var(--muted) !important; }
+.signup .formkit-alert-success { background: var(--linen) !important; border-color: var(--ticking) !important; color: var(--walnut) !important; border-radius: 0 !important; }
