@@ -4,7 +4,9 @@
 .hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); }
 .hero__lead {
   min-height: 460px; padding: clamp(40px, 5vw, 72px);
-  background: var(--ticking); color: var(--linen);
+  background-color: var(--ticking); color: var(--linen);
+  /* faint linen ticking stripes, as on the earlier "Give back" card */
+  background-image: repeating-linear-gradient(90deg, transparent 0 22px, rgba(236, 229, 216, .16) 22px 25px);
   display: flex; flex-direction: column; justify-content: flex-end;
 }
 .hero__kicker { margin-bottom: 14px; font-size: 26px; color: var(--rose); }
