@@ -1,20 +1,21 @@
 /* Home page */
 
 /* Hero */
-.hero { display: grid; grid-template-columns: 1fr; }
+.hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); }
 .hero__lead {
-  min-height: 420px; padding: clamp(40px, 5vw, 72px) max(var(--gutter), calc((100% - var(--narrow)) / 2));
+  min-height: 460px; padding: clamp(40px, 5vw, 72px);
   background: var(--ticking); color: var(--linen);
   display: flex; flex-direction: column; justify-content: flex-end;
 }
 .hero__kicker { margin-bottom: 14px; font-size: 26px; color: var(--rose); }
 .hero__title { font-size: clamp(56px, 6vw, 92px); line-height: .88; }
 .hero__intro { margin-top: 22px; max-width: 380px; font-size: 17px; }
+
 .hero__art {
-  min-height: 460px; background: var(--rose); overflow: hidden;
-  display: flex; align-items: flex-end; justify-content: center;
+  min-height: 460px; padding: clamp(24px, 4vw, 56px);
+  display: flex; align-items: center; justify-content: center;
 }
-.hero__drawing { width: 100%; max-width: 640px; }
+.hero__drawing { width: 100%; max-width: 620px; }
 
 /* The idea */
 .idea {
@@ -57,6 +58,6 @@
 
 @media (max-width: 560px) {
   .hero__lead { min-height: 0; padding-top: 64px; }
-  .hero__art { min-height: 0; }
+  .hero__art { min-height: 0; padding: 28px 16px; }
   .idea__steps > div { grid-template-columns: 96px 1fr; }
 }
