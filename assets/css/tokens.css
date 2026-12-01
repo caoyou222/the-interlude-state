@@ -19,6 +19,7 @@
 
   /* Type */
   --font-display: "Archivo Narrow", "Arial Narrow", sans-serif;
+  --font-wordmark: "Archivo", "Helvetica Neue", Arial, sans-serif;  /* set wide (125%) */
   --font-hand: "Caveat", cursive;
   --font-body: "Karla", system-ui, sans-serif;
 

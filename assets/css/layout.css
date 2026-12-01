@@ -27,10 +27,10 @@
   gap: 16px; padding: 22px var(--gutter);
 }
 .wordmark {
-  font-family: var(--font-display); font-weight: 700; text-transform: uppercase;
-  font-size: 24px; line-height: 1; text-decoration: none;
+  font-family: var(--font-wordmark); font-stretch: 125%; font-weight: 800;
+  text-transform: uppercase; letter-spacing: .06em;
+  font-size: 18px; line-height: 1; text-decoration: none; color: var(--walnut);
 }
-.wordmark em { font-weight: 500; }
 .site-header .btn { min-height: 44px; padding: 0 20px; font-size: 15px; white-space: nowrap; }
 
 /* Footer */
@@ -38,9 +38,14 @@
 .site-footer__inner { background: var(--ticking); color: var(--linen); padding: 36px 0; }
 .site-footer a { color: var(--linen); font-size: 14px; }
 .site-footer__top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px 40px; }
-.site-footer__wordmark { font-size: 24px; line-height: 1; }
+.site-footer .site-footer__wordmark { font-size: 16px; color: var(--linen); }
 .site-footer__tagline { font-size: 24px; color: var(--rose); }
 .site-footer__meta {
   margin-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between;
   gap: 8px 24px; font-size: 13px; color: var(--footer-legal);
+}
+
+@media (max-width: 480px) {
+  .site-header .wordmark { font-size: 13px; letter-spacing: .04em; }
+  .site-header .btn { padding: 0 14px; font-size: 14px; }
 }
