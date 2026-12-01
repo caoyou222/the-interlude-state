@@ -1,9 +1,9 @@
 /* Home page */
 
 /* Hero */
-.hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); }
+.hero { display: grid; grid-template-columns: 1fr; }
 .hero__lead {
-  min-height: 460px; padding: clamp(40px, 5vw, 72px);
+  min-height: 420px; padding: clamp(40px, 5vw, 72px) max(var(--gutter), calc((100% - var(--narrow)) / 2));
   background: var(--ticking); color: var(--linen);
   display: flex; flex-direction: column; justify-content: flex-end;
 }
