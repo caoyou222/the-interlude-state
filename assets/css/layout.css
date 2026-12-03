@@ -34,7 +34,6 @@
 .site-header .btn { min-height: 44px; padding: 0 20px; font-size: 15px; white-space: nowrap; }
 
 /* Footer */
-.site-footer__band { height: 14px; }
 .site-footer__inner { background: var(--ticking); color: var(--linen); padding: 36px 0; }
 .site-footer a { color: var(--linen); font-size: 14px; }
 .site-footer__top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px 40px; }
